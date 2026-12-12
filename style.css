@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#101a12;color:#e6f0e4}
+header{max-width:760px;margin:0 auto;padding:20px 16px 4px;display:flex;gap:14px;align-items:center}
+header svg{width:48px;height:48px}header h1{margin:0;font-size:26px}
+header p{margin:2px 0 0;color:#9db89b;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+main{max-width:760px;margin:0 auto;padding:14px 16px 28px}
+.hud{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.hud .box{flex:1;min-width:104px;background:#1a2b1d;border:1px solid #33543a;border-radius:8px;padding:10px 14px;text-align:center}
+.hud .n{font-size:24px;font-weight:bold;color:#ffd166;font-variant-numeric:tabular-nums}
+.hud .l{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#9db89b}
+canvas{display:block;width:100%;max-width:560px;margin:0 auto;background:#0a120b;border:2px solid #33543a;border-radius:8px;touch-action:none}
+.msg{text-align:center;min-height:26px;font-size:17px;margin:14px 0 4px;color:#ffd166}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.controls button{padding:12px 20px;border-radius:8px;border:1.5px solid #57a773;background:#57a773;color:#08130a;font-weight:bold;font-size:15px;cursor:pointer}
+.controls button.ghost{background:transparent;color:#a8d5a2}
+.pad{display:grid;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(3,64px);gap:6px;justify-content:center;margin:18px auto 0}
+.pad button{font-size:24px;border-radius:10px;border:1.5px solid #33543a;background:#1a2b1d;color:#e6f0e4;cursor:pointer}
+.pad button:active{background:#2c4a32}
+.hint{text-align:center;color:#9db89b;font-size:14px;line-height:1.6;margin-top:14px}
+footer{text-align:center;padding:18px;color:#7d967b;font-size:13px}

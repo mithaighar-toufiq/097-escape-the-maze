@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#97 Escape the Maze — Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="4" fill="none" stroke="#57a773" stroke-width="3"/><path d="M4 16h24M16 16v14M16 30h18M34 16v22M4 34h14" stroke="#57a773" stroke-width="3" fill="none"/><circle cx="11" cy="10" r="3.2" fill="#ffd166"/><rect x="38" y="38" width="6" height="6" fill="#e8710a"/></svg>
+<div><h1>#97 Escape the Maze</h1><p>Beginner &middot; TOUSI 152 Projects</p></div></header>
+<main>
+<div class="hud">
+<div class="box"><div class="n" id="level">1</div><div class="l">Level</div></div>
+<div class="box"><div class="n" id="time">0.0s</div><div class="l">Time</div></div>
+<div class="box"><div class="n" id="steps">0</div><div class="l">Steps</div></div>
+<div class="box"><div class="n" id="best">—</div><div class="l">Best (this level)</div></div>
+</div>
+<canvas id="game" width="560" height="560" aria-label="Maze game board"></canvas>
+<p class="msg" id="msg">Reach the orange exit. Timer starts on your first move.</p>
+<div class="controls">
+<button id="newMaze">New maze</button>
+<button id="restart" class="ghost">Restart level</button>
+<button id="levelDown" class="ghost">Level −</button>
+<button id="levelUp" class="ghost">Level +</button>
+</div>
+<div class="pad" aria-label="Touch controls">
+<span></span><button data-dir="up" aria-label="Move up">↑</button><span></span>
+<button data-dir="left" aria-label="Move left">←</button><button data-dir="down" aria-label="Move down">↓</button><button data-dir="right" aria-label="Move right">→</button>
+<span></span><span></span><span></span></div>
+<p class="hint">Arrow keys or WASD on keyboard, buttons or swipe on the board for touch.<br>Each level is a bigger maze. Best times are saved on this device only.</p>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
